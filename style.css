@@ -1,0 +1,159 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    list-style: none;
+    text-decoration: none;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.nav__bar{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 20px;
+}
+
+.list{
+    display: flex;
+    gap: 40px;
+    list-style: none;
+    margin: 0px;
+    padding: 0px;
+}
+
+.right{
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.container{
+    background-color: rgba(39, 44, 61, 1);
+
+}
+
+.list__link{
+    font-size: 20px;
+    font-weight: 400;
+    color: rgba(255, 255, 255, 1);
+    transition: 0.2s all ease;
+}
+
+.list__link:hover{
+    color: rgba(255, 156, 40, 1);
+}
+
+.BLOG{
+    font-size: 20px;
+    font-weight: 400;
+    color: rgba(255, 156, 40, 1);
+}
+
+.qidiruv{
+    background-color : rgba(64, 72, 100, 1);
+    color: white;
+}
+.input{
+     background-color : rgba(64, 72, 100, 1);
+     color: white;
+}
+.league{
+     background-color : rgba(64, 72, 100, 1);
+     color: white;
+}
+header{
+    height: 100vh;
+    background-image: url('./orqafon.png');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+
+.title{
+    text-align: center;
+    font-weight: 400;
+    font-size: 32px;
+    color: rgba(255, 255, 255, 1);
+}
+.box img{
+     width: 250px;    
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+}
+.box{
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    align-items: center;
+}
+body{
+    background: black;
+}
+
+.ozi {
+    width: 80%;            
+    margin: 0 auto;
+}
+
+.muhimi {
+    display: flex;
+    gap: 20px;             
+    align-items: flex-start;
+    margin-bottom: 50px;   
+}
+
+.muhimi img {
+    width: 350px;
+    border-radius: 10px;
+}
+
+.muhimi h3 {
+    margin-top: 0;
+    color: white;
+    font-size: 24px;
+}
+
+.muhimi p {
+    color: #ccc;
+    line-height: 1.6;
+}
+
+.ozi{
+    background-color: rgba(27, 30, 39, 1);
+}
+footer{
+    background-color: rgba(39, 44, 61, 1);
+}
+.navbar{
+    width: 100%;
+    height: 70px;
+    background-color: #1e2534;
+    display: flex;
+    align-items: center;
+    padding: 0 40px;
+    justify-content: space-between;
+}
+
+.logo img{
+    width: 32px; 
+}
+
+.list-links{
+    display: flex;
+    gap: 40px;
+    list-style: none;
+}
+
+.list-links a{
+    color: #d4d6da;
+    text-decoration: none;
+    font-size: 14px;
+    font-family: sans-serif;
+    letter-spacing: 1px;
+    transition: 0.2s;
+}
+
+.list-links a:hover{
+    color: #ffba49; /* Sariq hover */
+}
